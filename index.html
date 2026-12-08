@@ -96,8 +96,10 @@ a{color:inherit}
 .rows small{display:block;color:var(--soft);font-size:14px}
 .pocket{position:absolute;top:-14px;left:28px;background:var(--terra);color:#fff;font:700 13px Montserrat,sans-serif;padding:4px 12px;border-radius:999px}
 .date{background:var(--sage);}
-.ordergrid{align-items:start;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr)}
-@media(max-width:820px){.ordergrid{grid-template-columns:1fr}}
+.ordergrid{grid-template-columns:minmax(0,1fr);max-width:680px}
+.know{list-style:none;margin:0 0 14px;padding:12px 14px;border-radius:12px;border:1px dashed var(--line);font-size:13.5px;line-height:1.45;color:var(--soft)}
+.know li{padding:2px 0}
+.know b{color:var(--ink);font-weight:600}
 .f{border:0;margin:0 0 18px;padding:0}
 .f legend,.fields label{font:600 14px Montserrat,sans-serif;margin-bottom:8px;padding:0}
 .qty{display:inline-flex;align-items:center;gap:6px;border:1.5px solid var(--line);border-radius:999px;padding:4px}
@@ -168,7 +170,14 @@ a{color:inherit}
     <ul class="rows total" id="total">
       <li><span>Hats <small id="hatLine">1 × $8.00</small></span><b id="hatSum">$8.00</b></li>
       <li id="shipRow"><span>Shipping <small id="shipSvc">Enter your address to see it</small></span><b id="shipSum">—</b></li>
-      <li><span>Sales tax <small>Figured for your location at checkout</small></span><b>at checkout</b></li>
+    </ul>
+
+    <ul class="know" aria-label="Good to know">
+      <li><b>Shipping:</b> USPS Ground Advantage, tracked. You pay the real postage, nothing extra.</li>
+      <li><b>Pickup:</b> free in St. George. We’ll text you to set a time.</li>
+      <li><b>By Christmas:</b> order by <span id="cutoff">Dec 15</span> so it ships in time.</li>
+      <li><b>Address:</b> please double-check it before checkout.</li>
+      <li><b>Questions?</b> DM us on Instagram.</li>
     </ul>
 
     <label class="agree"><input type="checkbox" id="agree"> <span>I understand all sales are final.</span></label>
@@ -184,17 +193,7 @@ a{color:inherit}
     </div>
   </form>
 
-  <div class="card">
-    <span class="pocket date">Good to know</span>
-    <h2>The fine print</h2>
-    <ul class="rows">
-      <li><span>Shipping<small>USPS Ground Advantage, tracked. You pay the real postage for your address, nothing extra.</small></span></li>
-      <li><span>Pickup<small>Free in St. George. We’ll text you to set a time.</small></span></li>
-      <li><span>Want it by Christmas?<small>Order by this date so it ships in time.</small></span><b id="cutoff">Dec 15</b></li>
-      <li><span>All sales final<small>Please double-check your address.</small></span><b>No returns</b></li>
-      <li><span>Questions?<small>Send us a DM on Instagram.</small></span></li>
-    </ul>
-  </div>
+
 </div></section>
 
 <style>
